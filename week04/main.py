@@ -1,4 +1,5 @@
-from week04.inventory.product import Product
+from inventory.product import Product
+from inventory.report import inventory_total
 
 def main():
     # สร้างสินค้าเริ่มต้น

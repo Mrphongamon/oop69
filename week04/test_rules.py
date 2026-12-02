@@ -1,4 +1,4 @@
-from week04.inventory.product import Product
+from inventory.product import Product
 
 print("=== สรุปผลการทดสอบกฎธุรกิจ T1–T9 ===")
 

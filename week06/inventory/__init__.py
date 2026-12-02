@@ -1,0 +1,1 @@
+# ไฟล์เปล่าสำหรับกำหนดให้โฟลเดอร์ inventory เป็น Python Package
